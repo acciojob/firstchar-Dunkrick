@@ -1,5 +1,6 @@
 function firstChar(text) {
-  // your code here
+  const firstChar = text.replace(/\s+/g, '')[0];
+	return firstChar;
 }
 
 // Do not change the code below
