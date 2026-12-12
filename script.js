@@ -1,6 +1,12 @@
 function firstChar(text) {
-  const firstChar = text.replace(/\s+/g, '')[0];
-	return firstChar;
+	  if (typeof text !== 'string') return '';
+	  const cleaned = text.replace(/\s+/g, '');
+
+	if (cleaned.length === 0) {
+	    return '';
+	  }
+
+  return cleaned.charAt(0);
 }
 
 // Do not change the code below
